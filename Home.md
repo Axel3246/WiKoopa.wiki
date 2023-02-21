@@ -1,1 +1,19 @@
-Welcome to the WiKoopa wiki!
+# Home - Koopas Wiki
+
+<div align=center>
+<img src="https://lh3.googleusercontent.com/OXbs9wICJEslrCE230j3n-KsKkKGG7N6e3CYtIQ6-TQgIDSdaJbQWWP1FrRvXI_Pd_rGrZkjpxKI831qrshuPyzcE3xOUZ7fVKXHT2SX3eJ4-xwAKw-cTkg7MdZE-SYekqjo4hHSrosNIpYdi97uaWTnDzO6Uw_JVRRryoBgH0a7B_g9XpjEVYeO6A3uzXpvJWe34lkk-6gs65pCeuObfkAN_wjtPJaEBD7gFPxemx8sep-ysuCp0hzrrBl8bTbVbLaeDQ9Y6fj1G7efU0Ff94M265QaQRYT3PQjFgg0CMPX2_BBSs7wYjC1UMD8dq6fbtpnBQfsuz0lDwp5Cox0FxC585X6z454a84_cPyco8UNAlgfrg_c2Vac5bLu6-1LS9pIRKFiglH4ju8k-YE8oXmUGxHyXRakyRf0_9vbZYXBlhW2TsWdtkW47QizNqiQzD1rsB9FFW4k8RKtt1m-ebqTJCg4AZgciceEnir4m-_doRINYQsnznOtle9NV2LIXfxrLH4IXVJ9BhTakbAI2T_f8cGIlcONBQdkH90wJsKPJkeOyK3BdDcQVfzOlCOyG0QbKAGN1iGjRl2WTP0G8RRBTX37GcHFrNKXOjmv8qWcvHO_x1VOnD73gh-cpNchxHMZAtEw6FYS6V126WdB97t5VsD5gBdc2_Dkvh6MlKzXftV0VcukTueFrS2i1LGZl3zzUae4dydZKSDuH2ud1SYXXpfCXqbDNsz7RpKqvmdMCQHrl4AUG9yX0z2CAXqMmZovML8KrMPgXsMiujODNuTfaDrPy1trQAXIk_n8JdXmF_rypABur5bPPqm5vJ_HOhF1RdWXGkFXvKGP-2TTIwjkqudne08IkBalYalNHhGXzvv9C7beCH42W1BFH-eRcbsUsYgYJ4-3yNcqBJ5IJHcFfNeYQsI7ZzaLuTe1gRI-Yog_kTL1sPcCPLH2jWM0uisC3jLi1tZ9qD9LjIbfxvCoghgN0KlDJJIpmq5jWjFWDWL6eD21-XfJlFJtcpPhhpwVIH4Cfyb-93KfWu1oin1YQV4YWerOBfAPPSt2sX1_nvZiNLSDAEf9s6s=w328-h331-no?authuser=0" width ="20%" height="20%">
+</div>
+
+# ¿Quiénes somos?
+
+# Nuestra Misión
+
+# Nuestra Visión
+
+# Nuestros Valores
+
+# El Equipo
+
+<a href="https://github.com/Axel3246/WiKoopa/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=Axel3246/WiKoopa" />
+</a>

@@ -6,6 +6,8 @@
 
 # ¿Quiénes somos?
 
+Koopas es una startup de tecnología que busca brindar innovación y desarrollo tecnológico a empresas varias.
+
 ## Nuestra Misión
 Proveer soluciones a diversas problemáticas mediante el desarrollo de software de la forma más eficiente para todos.
 
